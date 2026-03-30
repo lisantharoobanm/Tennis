@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tennis – The Game of Champions</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0b8457, #1fa67a);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+    nav {
+      background: #083d2b;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      color: #0b8457;
+      margin-top: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    footer {
+      background: #083d2b;
+      color: #fff;
+      text-align: center;
+      padding: 15px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎾 Tennis</h1>
+    <p>The Game of Skill, Speed, and Strategy</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#rules">Rules</a>
+    <a href="#players">Famous Players</a>
+    <a href="#tournaments">Grand Slams</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About Tennis</h2>
+      <p>
+        Tennis is a popular sport played between two players (singles) or two teams of two players (doubles).
+        The objective is to hit the ball over the net into the opponent’s court in such a way that they cannot
+        return it successfully.
+      </p>
+    </section>
+
+    <section id="rules">
+      <h2>Basic Rules</h2>
+      <ul>
+        <li>A match is divided into sets and games.</li>
+        <li>Points are scored as 15, 30, 40, and game.</li>
+        <li>The ball must land inside the court boundaries.</li>
+        <li>Players alternate serves each game.</li>
+      </ul>
+    </section>
+
+    <section id="players">
+      <h2>Famous Tennis Players</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="Roger_Federer.webp" alt="Roger Federer" />
+          <h3>Roger Federer</h3>
+          <p>Known for elegance, precision, and multiple Grand Slam titles.</p>
+        </div>
+        <div class="card">
+          <img src="Rafael.webp" alt="Rafael Nadal" />
+          <h3>Rafael Nadal</h3>
+          <p>Famous for strength, topspin, and dominance on clay courts.</p>
+        </div>
+        <div class="card">
+          <img src="Serena_Williams.webp" alt="Serena Williams" />
+          <h3>Serena Williams</h3>
+          <p>One of the greatest women players with power and consistency.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tournaments">
+      <h2>Grand Slam Tournaments</h2>
+      <div class="grid">
+        <div class="card"><h3>Australian Open</h3><p>Played on hard courts in Australia.</p></div>
+        <div class="card"><h3>French Open</h3><p>Famous clay-court tournament in Paris.</p></div>
+        <div class="card"><h3>Wimbledon</h3><p>Historic grass-court tournament in England.</p></div>
+        <div class="card"><h3>US Open</h3><p>Major hard-court tournament in the USA.</p></div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Tennis Webpage | Designed for Learning</p>
+  </footer>
+
+</body>
+</html>
